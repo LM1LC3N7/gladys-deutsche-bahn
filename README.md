@@ -19,3 +19,5 @@ npm run format:check
 ```
 
 Licensed under the Apache License 2.0.
+
+Deutsche Bahn and its logo are trademarks of Deutsche Bahn AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deutsche Bahn AG.

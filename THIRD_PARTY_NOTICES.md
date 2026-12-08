@@ -29,3 +29,5 @@ with nor endorsed by Deutsche Bahn AG.
 - FaserF/ha-deutschebahn (Apache-2.0, archived since 2025-01, version 3.0.5):
   read only to check its license; it scrapes another service (the `schiene`
   library), nothing of it is used.
+
+Deutsche Bahn and its logo are trademarks of Deutsche Bahn AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deutsche Bahn AG.

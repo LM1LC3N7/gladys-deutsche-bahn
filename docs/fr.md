@@ -144,3 +144,5 @@ Les données sont modifiées : horaires prévus et changements en direct
 fusionnés, filtrés par ligne et direction, et résumés (prochain départ, retard
 en minutes entières, nombre de départs perturbés). Le widget affiche l’heure
 des données en direct qu’il montre.
+
+Deutsche Bahn et son logo sont des marques de Deutsche Bahn AG. Cette intégration est non officielle, sans lien avec Deutsche Bahn AG ni approuvée par Deutsche Bahn AG.

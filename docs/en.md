@@ -135,3 +135,5 @@ The data is modified: the planned timetable and the live changes are merged,
 filtered by line and direction, and summarised (next departure, delay in
 whole minutes, count of disrupted departures). The widget shows the time of
 the live data it displays.
+
+Deutsche Bahn and its logo are trademarks of Deutsche Bahn AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deutsche Bahn AG.

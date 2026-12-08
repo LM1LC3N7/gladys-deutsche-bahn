@@ -83,3 +83,4 @@
   station in 5xx in a round (review r1).
 - **Times**: local time of Germany (Europe/Berlin, Intl of Node); the text
   shows the planned time.
+- 2026-12-08 — Logo: permitted; DB API Marketplace terms (https://developers.deutschebahn.com/db-api-marketplace/apis/nutzungsbedingungen §6) only reserve rights on the Marketplace content in general, no clause on logos; logo = header PNG of https://www.deutschebahn.com/de (deutschebahn_com_Absenderkennzeichnung-data.png); holder Deutsche Bahn AG read on https://www.deutschebahn.com/en/legal-6934532.
